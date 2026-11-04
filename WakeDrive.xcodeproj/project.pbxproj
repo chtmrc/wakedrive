@@ -1,0 +1,332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0186929A2DE34F66B3D7E5B4 /* CarPlayAndAudioCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C06CBD3D460442A97043BDF /* CarPlayAndAudioCoordinator.swift */; };
+		0368B84B563140D785AD59D0 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1A7DCD82E4428A88957B8C /* WatchConnectivityManager.swift */; };
+		294584BC5C464EB1B05B2E1B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4CE66D93C304838B082D020 /* ContentView.swift */; };
+		38CBFECF46FF46A1BA636B32 /* WakeDriveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609C7E5215D24895B6B573BA /* WakeDriveApp.swift */; };
+		5700837875014AD4A595879F /* WakeDriveIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7473FF0D3FF4893BA48DCCA /* WakeDriveIntents.swift */; };
+		CA48634CA3944F8296DB5B56 /* RestAreaLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB568EB7D955484A8C28E81B /* RestAreaLocator.swift */; };
+		E77646BE38AC4066A108352C /* DrowsinessMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCBC19EB75C45239068775B /* DrowsinessMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3161BC0C9ACB45B9A14DB395 /* WakeDrive.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WakeDrive.entitlements; sourceTree = "<group>"; };
+		609C7E5215D24895B6B573BA /* WakeDriveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeDriveApp.swift; sourceTree = "<group>"; };
+		8C1A7DCD82E4428A88957B8C /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		9C06CBD3D460442A97043BDF /* CarPlayAndAudioCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayAndAudioCoordinator.swift; sourceTree = "<group>"; };
+		9DE2158DCC9443718EBA07B3 /* WakeDrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WakeDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3EB64875BBA4FA7A3AD70FE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B7473FF0D3FF4893BA48DCCA /* WakeDriveIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeDriveIntents.swift; sourceTree = "<group>"; };
+		C4CE66D93C304838B082D020 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CB568EB7D955484A8C28E81B /* RestAreaLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestAreaLocator.swift; sourceTree = "<group>"; };
+		CBCBC19EB75C45239068775B /* DrowsinessMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrowsinessMonitor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B9442F5838B944EC9295B179 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A6BAF7C6EF1E41698AB6595B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9DE2158DCC9443718EBA07B3 /* WakeDrive.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BADA197F97A74947A179CFF1 = {
+			isa = PBXGroup;
+			children = (
+				609C7E5215D24895B6B573BA /* WakeDriveApp.swift */,
+				C4CE66D93C304838B082D020 /* ContentView.swift */,
+				CBCBC19EB75C45239068775B /* DrowsinessMonitor.swift */,
+				CB568EB7D955484A8C28E81B /* RestAreaLocator.swift */,
+				8C1A7DCD82E4428A88957B8C /* WatchConnectivityManager.swift */,
+				B7473FF0D3FF4893BA48DCCA /* WakeDriveIntents.swift */,
+				9C06CBD3D460442A97043BDF /* CarPlayAndAudioCoordinator.swift */,
+				B3EB64875BBA4FA7A3AD70FE /* Info.plist */,
+				3161BC0C9ACB45B9A14DB395 /* WakeDrive.entitlements */,
+				A6BAF7C6EF1E41698AB6595B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		30AFF2CFD3644B19BBF86C5A /* WakeDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2293CBD67FAE4FC58B9ABAA6 /* Build configuration list for PBXNativeTarget "WakeDrive" */;
+			buildPhases = (
+				091A2725C353476BA8D7AD04 /* Sources */,
+				B9442F5838B944EC9295B179 /* Frameworks */,
+				1A5793F4942A422BBB505C17 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WakeDrive;
+			productName = WakeDrive;
+			productReference = 9DE2158DCC9443718EBA07B3 /* WakeDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A6CD864F8A7443EBBD451C1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					30AFF2CFD3644B19BBF86C5A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 6F8BB8765AAB405ABD8E2464 /* Build configuration list for PBXProject "WakeDrive" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BADA197F97A74947A179CFF1;
+			productRefGroup = A6BAF7C6EF1E41698AB6595B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30AFF2CFD3644B19BBF86C5A /* WakeDrive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A5793F4942A422BBB505C17 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		091A2725C353476BA8D7AD04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38CBFECF46FF46A1BA636B32 /* WakeDriveApp.swift in Sources */,
+				294584BC5C464EB1B05B2E1B /* ContentView.swift in Sources */,
+				E77646BE38AC4066A108352C /* DrowsinessMonitor.swift in Sources */,
+				CA48634CA3944F8296DB5B56 /* RestAreaLocator.swift in Sources */,
+				0368B84B563140D785AD59D0 /* WatchConnectivityManager.swift in Sources */,
+				5700837875014AD4A595879F /* WakeDriveIntents.swift in Sources */,
+				0186929A2DE34F66B3D7E5B4 /* CarPlayAndAudioCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		17F4D8F0F2A34D7F96A0082F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = WakeDrive.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9BJRFXW9Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakedrive.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		33B0865F0E4B4E95B2E22912 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		572DF98246D843978A725515 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		6729C5BE09EA463FAC1CE496 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = WakeDrive.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9BJRFXW9Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakedrive.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2293CBD67FAE4FC58B9ABAA6 /* Build configuration list for PBXNativeTarget "WakeDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17F4D8F0F2A34D7F96A0082F /* Debug */,
+				6729C5BE09EA463FAC1CE496 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6F8BB8765AAB405ABD8E2464 /* Build configuration list for PBXProject "WakeDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				572DF98246D843978A725515 /* Debug */,
+				33B0865F0E4B4E95B2E22912 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A6CD864F8A7443EBBD451C1 /* Project object */;
+}
