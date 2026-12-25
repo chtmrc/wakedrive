@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "30AFF2CFD3644B19BBF86C5A"
+               BlueprintIdentifier = "E358EE11A67E488D836C05FA"
                BuildableName = "WakeDrive.app"
                BlueprintName = "WakeDrive"
                ReferencedContainer = "container:WakeDrive.xcodeproj">
@@ -45,8 +45,9 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5EBE13B02D154D60BE5FC648"
+            BlueprintIdentifier = "E358EE11A67E488D836C05FA"
             BuildableName = "WakeDrive.app"
+            BlueprintName = "WakeDrive"
             ReferencedContainer = "container:WakeDrive.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
